@@ -279,5 +279,45 @@ export const projects: Project[] = [
     ],
     focus: ["Cafe ordering", "Demo accounts", "Tablet UI", "Admin access"],
     liveUrl: "https://caffe-kiosk.vercel.app/"
+  },
+  {
+    title: "Amihan Shores",
+    slug: "amihan-shores",
+    category: "Beach Resort Booking System",
+    summary:
+      "A beach resort and villa booking platform for accommodations, activities, guest reviews, and resort management.",
+    description:
+      "Amihan Shores brings together online booking, rooms and villas, resort activities, guest reviews, and a resort management dashboard.",
+    problem:
+      "Resort reservations and guest information can be difficult to organize when accommodation details, activities, and booking records are handled separately.",
+    solution:
+      "The platform connects accommodation browsing and online booking with resort management tools for reservations, guests, activities, and reviews.",
+    customizable:
+      "Can be customized for beach resorts, private villas, room categories, activity offerings, booking rules, and resort branding.",
+    images: [
+      screenshot("/assets/projects/amihanshores.png", "Amihan Shores beach resort and villa booking platform")
+    ],
+    focus: ["Resort Booking", "Rooms and Villas", "Activities", "Resort Management"],
+    liveUrl: "https://amihan-shores.vercel.app"
+  },
+  {
+    title: "Hobbyverse",
+    slug: "hobbyverse",
+    category: "Hobby E-Commerce and Community Platform",
+    summary:
+      "A hobby platform combining an online shop, tournaments, community features, and an owner management portal.",
+    description:
+      "Hobbyverse brings together shopping for Mini 4WD, RC cars, parts, and tools with tournament management, hobby community features, reviews, orders, and reservations.",
+    problem:
+      "Hobby shops and enthusiasts can find it difficult to coordinate product shopping, tournament participation, and community activity across separate channels.",
+    solution:
+      "The platform combines a hobby shop, tournament registration, community features, reviews, and order management in one place.",
+    customizable:
+      "Can be customized for hobby shops, product categories, racing tournaments, community showcases, order workflows, and shop branding.",
+    images: [
+      screenshot("/assets/projects/hobbyverse.png", "Hobbyverse hobby shop, tournament, and community platform")
+    ],
+    focus: ["Hobby Shop", "Tournament Management", "Community", "Order Management"],
+    liveUrl: "https://hobbyverse-one.vercel.app"
   }
 ];
